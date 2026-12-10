@@ -1,0 +1,334 @@
+PERFIL PROFESIONAL Y PORTAFOLIO TÉCNICO
+Nicolás Orbezo
+Ingeniero Electricista | Especialista en Automatización y Control Industrial
+Buenos Aires, Argentina
+
+======================================================================
+1. PERFIL PROFESIONAL
+======================================================================
+
+Ingeniero Electricista graduado de la Universidad Tecnológica Nacional (UTN), con experiencia en automatización y control industrial, programación de PLC, desarrollo de sistemas HMI/SCADA, robótica industrial, redes de comunicación y puesta en marcha de equipos y procesos.
+
+Experiencia en entornos industriales, especialmente en aplicaciones de manufactura automotriz, plantas compresoras de gas y centrales térmicas. Ha participado tanto en el desarrollo de programas y sistemas de control desde cero como en el mantenimiento, actualización, diagnóstico y resolución de fallas en instalaciones existentes.
+
+Su experiencia combina tareas de ingeniería y programación con asistencia técnica, soporte a clientes, commissioning en campo, pruebas FAT/SAT, documentación y resolución de problemas en instalaciones industriales. Ha trabajado con tecnologías Siemens, Rockwell Automation y ABB.
+
+Orientación profesional:
+- Automatización y control de procesos industriales.
+- Programación, modificación y diagnóstico de PLC.
+- Desarrollo y configuración de interfaces HMI y sistemas SCADA.
+- Puesta en marcha, integración y pruebas de sistemas.
+- Diagnóstico de fallas en equipos, redes y sistemas de control.
+- Soporte técnico remoto y presencial a clientes.
+- Integración de equipos y comunicaciones industriales.
+- Registro, almacenamiento y análisis de datos de procesos.
+- Elaboración y actualización de documentación e informes técnicos.
+
+======================================================================
+2. FORMACIÓN ACADÉMICA
+======================================================================
+
+Ingeniería Eléctrica
+Universidad Tecnológica Nacional (UTN)
+2018–2023
+
+======================================================================
+3. EXPERIENCIA PROFESIONAL
+======================================================================
+
+HEXATECHNIX — Ingeniero de Control
+Buenos Aires, Argentina | Octubre 2024 – Abril 2026
+
+Desarrollo, modificación y troubleshooting de programas de PLC Siemens y Rockwell Automation para maquinaria y sistemas industriales. Participación en proyectos que requirieron desarrollar programas de control desde cero.
+
+Responsabilidades y tareas:
+- Desarrollo de programas de PLC para máquinas y procesos industriales.
+- Diagnóstico y resolución de fallas en sistemas de automatización.
+- Puesta en marcha de equipos nuevos y componentes de sistemas existentes.
+- Soporte técnico durante la instalación y commissioning de sistemas en plantas industriales.
+- Atención de emergencias de automatización de manera remota y presencial.
+- Intervenciones en instalaciones de clientes en distintas localidades de Argentina.
+- Trabajo principalmente en aplicaciones vinculadas a la industria automotriz.
+- Análisis de problemas de control y coordinación de acciones para recuperar la operación de los equipos.
+
+DYNAMIUM — Ingeniero de Control
+Buenos Aires, Argentina | Octubre 2022 – Octubre 2024
+
+Desarrollo y mantenimiento de soluciones de automatización industrial, incluyendo PLC, HMI, SCADA, robótica y almacenamiento de datos de procesos.
+
+Responsabilidades y tareas:
+- Desarrollo, modificación y troubleshooting de programas de PLC.
+- Diseño, configuración y puesta a punto de sistemas HMI y SCADA.
+- Programación de robots industriales ABB.
+- Configuración y administración de controladores ABB IRC5.
+- Implementación de bases de datos Microsoft SQL Server para almacenar y analizar históricos de procesos.
+- Gestión, diagnóstico y resolución de problemas en redes industriales.
+- Integración de distintos componentes de automatización para asegurar la operación coordinada de los sistemas.
+- Mejora de procesos de control y disponibilidad de los sistemas industriales.
+
+ABB — Product Specialist, Motion Service
+Buenos Aires, Argentina | Febrero 2022 – Octubre 2022
+
+Experiencia en soporte de producto y servicio relacionado con accionamientos eléctricos (drives), repuestos y atención de necesidades técnicas de clientes.
+
+Responsabilidades y tareas:
+- Preparación de cotizaciones de equipos y repuestos para accionamientos eléctricos.
+- Gestión y seguimiento de requerimientos vinculados con drives y sus componentes.
+- Análisis de necesidades de clientes para identificar soluciones técnicas adecuadas.
+- Automatización y actualización de informes, reportes y plantillas mediante programación VBA.
+- Mejora de la precisión de datos y de la eficiencia de procesos administrativos y de cotización.
+- Colaboración con procesos de procurement y soporte comercial-técnico.
+
+======================================================================
+4. PROYECTOS Y EXPERIENCIA TÉCNICA DESTACADA
+======================================================================
+
+4.1. Puesta en marcha de plantas compresoras de gas — SAT
+
+Participación en la puesta en marcha de programas desarrollados y actualizaciones de sistemas de control en plantas compresoras de gas del sector midstream.
+
+Actividades:
+- Configuración e integración de distintos protocolos de comunicación.
+- Pruebas funcionales en instalaciones del cliente.
+- Verificación del comportamiento de los sistemas durante las etapas de arranque.
+- Diagnóstico y resolución de problemas detectados durante el commissioning.
+- Validación de la operación de los sistemas de control en campo.
+
+4.2. Pruebas de aceptación en fábrica — FAT
+
+Ejecución de pruebas sobre equipos, tableros de control, programas de software y secuencias lógicas antes de su instalación en planta.
+
+Actividades:
+- Verificación de equipos y tableros de control.
+- Prueba de programas de PLC y secuencias de funcionamiento.
+- Comprobación del cumplimiento de especificaciones técnicas y criterios operativos.
+- Identificación de problemas potenciales antes del despliegue.
+- Trabajo conjunto con equipos de ingeniería para corregir observaciones.
+- Preparación de los sistemas para su posterior instalación y puesta en marcha.
+
+4.3. Programación avanzada de PLC Siemens
+
+Desarrollo y optimización de programas para PLC Siemens S7-1200 y S7-1500 en diferentes aplicaciones industriales.
+
+También brindó soporte sobre sistemas legacy basados en Siemens S7-300 y S7-400, incluyendo actualización, diagnóstico y troubleshooting para mantener la continuidad operativa de instalaciones existentes.
+
+4.4. Desarrollo de SCADA para centrales térmicas
+
+Desarrollo de sistemas SCADA utilizando WinCC Explorer para estaciones de bombeo de combustible en centrales térmicas.
+
+Alcance funcional:
+- Desarrollo de interfaces de operación y supervisión.
+- Diseño e implementación de sistemas de alarmas.
+- Configuración de roles y permisos de usuarios.
+- Registro y almacenamiento de datos históricos.
+- Desarrollo de pantallas orientadas a facilitar la operación y el monitoreo.
+- Mejora de las capacidades de supervisión y control de las instalaciones.
+
+4.5. Automatización de maquinaria industrial para el sector automotriz
+
+Desarrollo y troubleshooting de programas Siemens y Rockwell para maquinaria industrial, incluyendo aplicaciones programadas desde cero. Participación en la puesta en marcha de equipos y componentes nuevos en plantas automotrices de Argentina, además de soporte remoto y presencial ante emergencias de automatización.
+
+======================================================================
+5. CONOCIMIENTOS Y ÁREAS TÉCNICAS
+======================================================================
+
+AUTOMATIZACIÓN Y CONTROL
+- Programación de PLC.
+- Desarrollo y modificación de lógica de control.
+- Diagnóstico y troubleshooting de sistemas automatizados.
+- Automatización de máquinas y procesos industriales.
+- Puesta en marcha y commissioning.
+- Integración de sistemas de control.
+- Pruebas funcionales y validación de secuencias.
+
+PLC Y PLATAFORMAS DE AUTOMATIZACIÓN
+- Siemens TIA Portal.
+- Siemens Step 7.
+- Siemens Simatic Manager.
+- Siemens S7-300, S7-400, S7-1200 y S7-1500.
+- Rockwell Automation Studio 5000.
+- RSLogix 5000.
+- Controladores CompactLogix.
+- Programación y diagnóstico de PLC Siemens y Rockwell.
+
+HMI Y SCADA
+- Siemens WinCC.
+- WinCC Explorer.
+- Rockwell FactoryTalk View Machine Edition.
+- Rockwell FactoryTalk View Site Edition.
+- Desarrollo y configuración de pantallas de operación.
+- Alarmas, históricos, roles de usuario y supervisión de procesos.
+
+ROBÓTICA INDUSTRIAL
+- Robots industriales ABB.
+- Controladores ABB IRC5.
+- Programación y configuración de robots.
+- ABB RobotStudio.
+
+REDES Y COMUNICACIONES INDUSTRIALES
+- Gestión y diagnóstico de redes industriales.
+- Integración de dispositivos y sistemas de control.
+- Protocolos de comunicación industrial.
+- Experiencia en entornos OT.
+- Diagnóstico de problemas de comunicación entre equipos.
+
+DATOS Y PROGRAMACIÓN
+- Microsoft SQL Server.
+- Almacenamiento y consulta de históricos de procesos.
+- Visual Basic for Applications (VBA).
+- Visual Basic Scripts.
+- Visual Basic Forms.
+- Automatización de reportes y plantillas.
+
+INGENIERÍA ELÉCTRICA Y DISEÑO
+- Interpretación de esquemas eléctricos.
+- Instalaciones eléctricas.
+- Sistemas eléctricos de potencia.
+- Tableros y switchgear.
+- Equipamiento de subestaciones.
+- Transformadores de potencia.
+- Relés de protección SIPROTEC.
+- Electrónica de potencia y electrónica digital.
+- Diseño y documentación eléctrica.
+
+SOFTWARE DE INGENIERÍA Y DISEÑO
+- AutoCAD.
+- Solid Edge.
+- EPLAN.
+- EPLAN Pro Panel.
+
+PRUEBAS Y SERVICIOS
+- Factory Acceptance Test (FAT).
+- Site Acceptance Test (SAT).
+- Commissioning de servicios y sistemas.
+- Pruebas de equipos, tableros, software y lógica de control.
+- Diagnóstico y soporte técnico en campo.
+
+ÁREAS COMPLEMENTARIAS
+- Infraestructura de datacenters.
+- Tecnologías de la información (IT).
+- Tecnologías de operación industrial (OT).
+- Gestión de sistemas y redes industriales.
+
+======================================================================
+6. TECNOLOGÍAS Y COMPONENTES CON LOS QUE HA TRABAJADO
+======================================================================
+
+La experiencia técnica incluye, entre otros:
+- PLC Siemens de las familias S7-300, S7-400, S7-1200 y S7-1500.
+- Plataformas Rockwell CompactLogix y Studio 5000.
+- Sistemas HMI/SCADA Siemens y Rockwell.
+- Robots ABB y controladores IRC5.
+- Accionamientos eléctricos ABB y equipos asociados a Motion Service.
+- Microsoft SQL Server para históricos de procesos.
+- Relés de protección SIPROTEC.
+- Redes y protocolos de comunicación industrial.
+- Equipos y sistemas de control utilizados en maquinaria industrial, plantas compresoras de gas y centrales térmicas.
+
+Herramientas y tecnologías adicionales conocidas por experiencia o práctica técnica:
+- Variadores PowerFlex 525.
+- Redes y dispositivos industriales Siemens Scalance.
+- Profibus.
+- Instrumentación y sensores industriales.
+- Sistemas de visión industrial Keyence y Cognex.
+
+Nota: los elementos de esta sección complementaria amplían el inventario técnico surgido de la experiencia y conversaciones profesionales; no todos aparecen individualizados en el CV.
+
+======================================================================
+7. IDIOMAS
+======================================================================
+
+- Español: nativo.
+- Inglés: avanzado, según CV. Capacidad para trabajar con documentación y manuales técnicos en inglés.
+- Alemán: intermedio, según CV.
+
+======================================================================
+8. MODALIDADES DE TRABAJO Y SERVICIOS QUE PUEDE APORTAR
+======================================================================
+
+En función de la experiencia laboral y las capacidades técnicas, las áreas de servicio profesional incluyen:
+
+- Programación de PLC Siemens y Rockwell.
+- Desarrollo de lógica de control para máquinas y procesos.
+- Modificación, actualización y mantenimiento de programas existentes.
+- Diagnóstico y resolución de fallas de automatización.
+- Desarrollo y modificación de HMI.
+- Desarrollo y configuración de sistemas SCADA.
+- Integración de equipos y comunicaciones industriales.
+- Puesta en marcha de máquinas, equipos y sistemas de control.
+- Soporte técnico remoto y presencial.
+- Asistencia ante emergencias de automatización.
+- Pruebas FAT y SAT.
+- Configuración y puesta a punto de robots ABB.
+- Implementación de históricos de procesos mediante SQL Server.
+- Automatización de reportes mediante VBA.
+- Documentación técnica y soporte a equipos de ingeniería y mantenimiento.
+
+Experiencia de trabajo tanto en oficina como en instalaciones de clientes, incluyendo intervenciones en distintas provincias de Argentina.
+
+======================================================================
+9. PROYECTOS TÉCNICOS PERSONALES Y ÁREAS DE EXPLORACIÓN
+======================================================================
+
+Los siguientes temas forman parte de proyectos personales, prototipos o áreas de interés técnico. No deben presentarse como trabajos realizados para clientes ni como experiencia laboral formal, salvo que posteriormente se documenten como tales.
+
+9.1. Alimentador automático para mascotas
+
+Diseño de un alimentador de alimento balanceado con estructura metálica, tolva y puerta de acceso automatizada. Se evaluaron perfiles de hierro, paneles de chapa galvanizada, una puerta plástica con bisagra y un actuador lineal eléctrico para controlar la apertura y el cierre.
+
+9.2. Proyectos de electrónica e IoT con ESP32
+
+Desarrollo experimental de un sistema basado en ESP32 con sensores, adquisición de variables y visualización local. Componentes considerados:
+- ESP32-D0WD-V3 con memoria flash de 4 MB.
+- Sensor DHT11 conectado a GPIO4.
+- Entrada analógica en GPIO34.
+- Display LCD mediante comunicación I2C, dirección 0x3F.
+- Backend de prueba con Node.js y Express.
+- Evaluación de actualización OTA utilizando SPIFFS.
+
+9.3. Marcado láser y fabricación de piezas
+
+Interés y exploración de aplicaciones comerciales y productivas mediante una máquina de marcado láser de fibra. Investigación de piezas metálicas pequeñas, productos de bajo volumen y alto valor agregado, y posibles aplicaciones de fabricación y personalización.
+
+9.4. Energía solar y sistemas BESS
+
+Interés profesional en soluciones de energía solar fotovoltaica para clientes industriales y comerciales (B2B), integración de sistemas de almacenamiento BESS, infraestructura de carga de vehículos eléctricos y sistemas de monitoreo. Se han estudiado conceptos de factor de potencia, medición, integración y supervisión de instalaciones de generación.
+
+======================================================================
+10. PERFIL PROFESIONAL PARA PRESENTACIÓN WEB
+======================================================================
+
+Versión breve:
+
+Ingeniero Electricista especializado en automatización y control industrial. Experiencia en programación de PLC Siemens y Rockwell, desarrollo de sistemas HMI/SCADA, robótica ABB, redes industriales y puesta en marcha de equipos y procesos. Ha trabajado en proyectos para los sectores automotriz, gasífero y energético, realizando desarrollo de software de control, integración, pruebas FAT/SAT, commissioning y soporte técnico remoto y presencial. Combina conocimientos de ingeniería eléctrica con programación, diagnóstico de fallas y orientación a la resolución de problemas industriales.
+
+Propuesta de valor:
+
+Ayudar a empresas industriales a desarrollar, integrar, mantener y optimizar sus sistemas de automatización y control. Capacidad para abordar proyectos desde la programación y configuración inicial hasta las pruebas, puesta en marcha y soporte posterior, trabajando con tecnologías Siemens, Rockwell y ABB.
+
+======================================================================
+11. DATOS DE CONTACTO PROFESIONAL
+======================================================================
+
+Nombre: Nicolás Orbezo
+Ubicación: Buenos Aires, Argentina
+Correo: orbezo1621@gmail.com
+Teléfono: +54 11 3134 1027
+LinkedIn: www.linkedin.com/in/nicolas-orbezo
+
+======================================================================
+12. NOTAS PARA LA FUTURA CONSTRUCCIÓN DEL SITIO WEB
+======================================================================
+
+La futura web puede organizarse en las siguientes secciones:
+- Inicio: presentación breve y propuesta de valor.
+- Perfil: formación, experiencia y enfoque profesional.
+- Servicios: programación PLC, HMI/SCADA, commissioning, troubleshooting y soporte.
+- Tecnologías: Siemens, Rockwell, ABB, SQL Server, redes industriales y herramientas de ingeniería.
+- Experiencia: Hexatechnix, Dynamium y ABB.
+- Proyectos: plantas compresoras de gas, FAT, programación PLC, SCADA para centrales térmicas y automatización automotriz.
+- Proyectos personales: IoT, prototipos y fabricación, claramente diferenciados de los proyectos laborales.
+- Contacto: correo, LinkedIn y formulario.
+
+Criterio de presentación:
+Distinguir claramente entre experiencia laboral, proyectos realizados en el marco de empleos, conocimientos técnicos y proyectos personales o áreas de exploración. No atribuir certificaciones, años de experiencia específicos por tecnología, resultados cuantificados ni responsabilidades que no estén respaldados por la información disponible.

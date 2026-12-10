@@ -1,0 +1,42 @@
+Future visual and content recommendations for Nicolás Orbezo's portfolio
+
+1. Replace or complement the studio portraits with authentic field photography.
+Professional photos in a plant, control cabinet, commissioning site or industrial workshop will make the portfolio feel more credible and specific. Use clear safety equipment, maintain client confidentiality, and obtain any required permissions before publishing.
+
+2. Add a concise professional headshot session.
+A neutral head-and-shoulders portrait with consistent lighting would work well for social media, CVs and the website header. Keep the current portraits as a secondary gallery rather than the only visual resource.
+
+3. Create a short introduction video.
+Record a 30- to 60-second video in English explaining your specialization, work philosophy and the types of projects you help solve. Use clean audio, a professional setting and subtitles.
+
+4. Produce short commissioning or project videos.
+Create 10- to 20-second clips showing a control panel, HMI screen, PLC workstation or FAT/SAT process. Blur sensitive equipment data, serial numbers and customer names before publication.
+
+5. Build a small project media library.
+For future projects, collect:
+- Wide and close-up photos of control panels and automation equipment.
+- HMI and SCADA screenshots with confidential values removed.
+- PLC block diagrams or process flow diagrams.
+- Short before-and-after sequences for migrations or troubleshooting work.
+- FAT/SAT documentation covers or diagrams that do not reveal private information.
+
+6. Document the personal ESP32 and IoT prototype.
+Photograph the hardware, enclosure, wiring and local interface. A short technical explanation of the system architecture would be useful, provided it is clearly labeled as a personal project.
+
+7. Document the pet feeder prototype.
+A clean product-style photo set and a short assembly or operation video could turn it into an attractive case study. Include the problem, components and lessons learned, while avoiding claims of industrial readiness.
+
+8. Add a project case-study format.
+When adding future work, use a consistent structure: challenge, environment, technical responsibility, technologies used, actions taken, validation and result. Keep every result factual and supported by project evidence.
+
+9. Request recommendations or written references.
+A few short professional references from former managers or colleagues could add trust. Publish only with approval and use their name, role and company if authorized.
+
+10. Add a downloadable portfolio PDF.
+A compact, visually designed PDF can complement the web portfolio for applications and technical-commercial conversations.
+
+11. Consider a professional domain and branded email.
+A domain such as nicolasorbezo.com and an email under that domain would give the portfolio a more established identity.
+
+12. Future analytics and SEO.
+Add a clear Open Graph title and image, a professional favicon, search-engine metadata and, later, analytics. This can improve sharing and visibility without changing the technical content.
